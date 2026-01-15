@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main(){
+    int score=0, ans;
+
+    printf("1) 2+2=?\n1)3 2)4\n");
+    scanf("%d",&ans);
+    if(ans==2) score++;
+
+    printf("2) Capital of Pakistan?\n1)Lahore 2)Islamabad\n");
+    scanf("%d",&ans);
+    if(ans==2) score++;
+
+    printf("Score = %d/2\n", score);
+    return 0;
+}
